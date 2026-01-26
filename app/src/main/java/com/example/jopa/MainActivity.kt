@@ -67,16 +67,16 @@ class MainActivity : ComponentActivity() {
             JopaTheme {
                 ErrorDialog()
 
-//                Cube6Arrows(
-//                    faces = listOf(
-//                        R.drawable.face_front,
-//                        R.drawable.face_right,
-//                        R.drawable.face_back,
-//                        R.drawable.face_left,
-//                        R.drawable.face_top,
-//                        R.drawable.face_bottom
-//                    )
-//                )
+                Cube6Arrows(
+                    faces = listOf(
+                        R.drawable.face_front,
+                        R.drawable.face_right,
+                        R.drawable.face_back,
+                        R.drawable.face_left,
+                        R.drawable.face_top,
+                        R.drawable.face_bottom
+                    )
+                )
 
             }
         }
