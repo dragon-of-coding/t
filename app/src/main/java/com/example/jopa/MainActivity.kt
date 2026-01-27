@@ -94,7 +94,7 @@ class MainActivity : ComponentActivity() {
         enableEdgeToEdge()
         setContent {
             JopaTheme {
-                //ErrorDialog()
+                //ErrorDialog()..
                 AllCardsScreen()
             }
         }
