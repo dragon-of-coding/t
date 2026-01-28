@@ -8,6 +8,7 @@ import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.update
 
+
 class CardScreenViewModel : ViewModel() {
 
     private val _cardState = MutableStateFlow(CardState.INACTIVE)
@@ -31,3 +32,4 @@ class CardScreenViewModel : ViewModel() {
         _count.value = (_count.value - 1).coerceAtLeast(1)
     }
 }
+
